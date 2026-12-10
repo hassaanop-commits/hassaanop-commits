@@ -13,6 +13,7 @@ Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engin
 - **Agent reliability & evaluation**: catching hallucinated tool results, silent failures and routing regressions before they reach users
 - **Tool-calling infrastructure**: Model Context Protocol (MCP) servers, schema design, context-budget optimization
 - **Production LLM systems**: multi-tenant backends, provider abstraction, cost tracking, approval-gated generation
+- **NLP for low-resource languages**: tooling for Roman Urdu and other informal, non-standard text
 - **Applied machine learning**: classical ML and deep learning on real-world scientific and financial data
 
 ---
@@ -23,6 +24,7 @@ Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engin
 |---|---|---|
 | [**fabricheck**](https://github.com/hassaanop-commits/fabricheck) | Audits agent transcripts (OpenAI, Anthropic, Claude Code) for fabricated results after tool failures, ungrounded numbers/IDs, unanswered calls and silently ignored errors. CLI + CI gate. | Python · zero deps |
 | [**mcp-loadbearing**](https://github.com/hassaanop-commits/mcp-loadbearing) | Finds which MCP tool descriptions are load-bearing before you compress them. In safe mode it saves tokens with no routing regressions. In aggressive mode it shows exactly which tools start getting confused. | Python · BM25 · CI |
+| [**romanurdu-norm**](https://github.com/hassaanop-commits/romanurdu-norm) | Unsupervised spelling normalization for Roman Urdu (UrduPhone + Lex-Var clustering with cannot-link constraints). 0.99 BCubed precision on its benchmark, with no labels needed. | Python · NLP · zero deps |
 | [**ai-commerce-os**](https://github.com/hassaanop-commits/ai-commerce-os) | Multi-tenant AI commerce platform. A LangGraph content pipeline drafts and humans approve before anything publishes. Pluggable LLM providers, per-org spend ceilings, structured logging. | FastAPI · Next.js · PostgreSQL · LangGraph · Docker |
 | [**hassaan-ai**](https://github.com/hassaanop-commits/hassaan-ai) | Personal assistant agent with persistent memory, a RAG knowledge base over your own documents, and tool use. | LangChain · Groq · FAISS · Gradio |
 | [**exoplanet-classification-ml**](https://github.com/hassaanop-commits/exoplanet-classification-ml) | Independent study classifying 9,564 NASA Kepler objects of interest. Model comparison, tuning, permutation importance and ablation. Random Forest reaches 80.4% accuracy. | scikit-learn · pandas |
