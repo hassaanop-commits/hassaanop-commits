@@ -1,0 +1,44 @@
+### Muhammad Hassaan — AI Engineer
+
+I build **reliable AI agents and the tooling that keeps them honest**: agent evaluation, LLM failure detection, tool-calling infrastructure (MCP), and production LLM applications with human-in-the-loop controls.
+
+Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engineering roles and internships**.
+
+---
+
+#### Focus areas
+
+- **Agent reliability & evaluation**: catching hallucinated tool results, silent failures and routing regressions before they reach users
+- **Tool-calling infrastructure**: Model Context Protocol (MCP) servers, schema design, context-budget optimization
+- **Production LLM systems**: multi-tenant backends, provider abstraction, cost tracking, approval-gated generation
+- **Applied machine learning**: classical ML and deep learning on real-world scientific and financial data
+
+---
+
+#### Featured work
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**fabricheck**](https://github.com/hassaanop-commits/fabricheck) | Audits agent transcripts (OpenAI, Anthropic, Claude Code) for fabricated results after tool failures, ungrounded numbers/IDs, unanswered calls and silently ignored errors. CLI + CI gate. | Python · zero deps |
+| [**mcp-loadbearing**](https://github.com/hassaanop-commits/mcp-loadbearing) | Finds which MCP tool descriptions are load-bearing before you compress them. In safe mode it saves tokens with no routing regressions. In aggressive mode it shows exactly which tools start getting confused. | Python · BM25 · CI |
+| [**ai-commerce-os**](https://github.com/hassaanop-commits/ai-commerce-os) | Multi-tenant AI commerce platform. A LangGraph content pipeline drafts and humans approve before anything publishes. Pluggable LLM providers, per-org spend ceilings, structured logging. | FastAPI · Next.js · PostgreSQL · LangGraph · Docker |
+| [**hassaan-ai**](https://github.com/hassaanop-commits/hassaan-ai) | Personal assistant agent with persistent memory, a RAG knowledge base over your own documents, and tool use. | LangChain · Groq · FAISS · Gradio |
+| [**exoplanet-classification-ml**](https://github.com/hassaanop-commits/exoplanet-classification-ml) | Independent study classifying 9,564 NASA Kepler objects of interest. Model comparison, tuning, permutation importance and ablation. Random Forest reaches 80.4% accuracy. | scikit-learn · pandas |
+| [**super-mario-engine**](https://github.com/hassaanop-commits/super-mario-engine) | Side-scrolling platformer written entirely in 16-bit x86 Assembly (VGA mode 13h). | NASM · DOS |
+
+---
+
+#### Toolbox
+
+- **Languages:** Python, TypeScript, C++, SQL, x86 Assembly
+- **AI / LLM:** LangGraph, LangChain, Anthropic / Gemini / Groq APIs, RAG, FAISS, MCP, agent evaluation
+- **ML:** scikit-learn, TensorFlow / Keras, pandas, NumPy
+- **Backend & infra:** FastAPI, Next.js, PostgreSQL, SQLAlchemy, Docker, GitHub Actions
+
+---
+
+#### How I build
+
+- **Measure, don't guess.** My tools ship with a reproducible example and real numbers in the README.
+- **Humans stay in control.** AI-generated output goes through review gates before it changes anything real.
+- **Tested and CI-checked.** My tooling projects have automated tests that CI runs on every push.
