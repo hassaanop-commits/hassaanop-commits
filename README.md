@@ -4,6 +4,8 @@ I build **reliable AI agents and the tooling that keeps them honest**: agent eva
 
 Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engineering roles and internships**.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Hassaan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-hassaan-a676223a5/) [![Email](https://img.shields.io/badge/Email-hassaanop69%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:hassaanop69@gmail.com)
+
 ---
 
 #### Focus areas
@@ -42,3 +44,10 @@ Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engin
 - **Measure, don't guess.** My tools ship with a reproducible example and real numbers in the README.
 - **Humans stay in control.** AI-generated output goes through review gates before it changes anything real.
 - **Tested and CI-checked.** My tooling projects have automated tests that CI runs on every push.
+
+---
+
+#### Contact
+
+- LinkedIn: [linkedin.com/in/muhammad-hassaan-a676223a5](https://www.linkedin.com/in/muhammad-hassaan-a676223a5/)
+- Email: [hassaanop69@gmail.com](mailto:hassaanop69@gmail.com)
