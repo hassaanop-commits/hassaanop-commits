@@ -22,6 +22,7 @@ Computer Science undergraduate at **FAST-NUCES**. Open to **remote AI / ML engin
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**chunkseam**](https://github.com/hassaanop-commits/chunkseam) | Finds where a RAG chunker cuts the evidence your questions need. Reports evidence containment, split code blocks and tables, and orphaned headings, and sweeps chunk sizes to find the smallest setting that keeps every span whole. | Python · zero deps · CI |
 | [**fabricheck**](https://github.com/hassaanop-commits/fabricheck) | Audits agent transcripts (OpenAI, Anthropic, Claude Code) for fabricated results after tool failures, ungrounded numbers/IDs, unanswered calls and silently ignored errors. CLI + CI gate. | Python · zero deps |
 | [**fewshot-leak**](https://github.com/hassaanop-commits/fewshot-leak) | Audits the prompts an eval actually sent for prompt contamination: eval items whose own copy, and gold answer, were retrieved into the few-shot examples. Reports the score on clean items with Wilson intervals, plus a leak-proof hash split and a CI gate. | Python · zero deps · CI |
 | [**leakprint**](https://github.com/hassaanop-commits/leakprint) | Finds hidden entity fingerprints, such as `(age, height_cm)`, that put the same patient or customer on both sides of a train/test split when no ID column exists. Measures the inflation with random vs grouped K-fold. Benchmark: 20/20 leaky splits caught, 0/20 false alarms. | Python · pandas · scikit-learn · CI |
